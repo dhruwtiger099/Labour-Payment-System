@@ -1,100 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="100%" height="100%" role="img" aria-label="Labour Payment System Animated Workflow">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="100%" height="100%" role="img" aria-label="Labour Payment System Detailed Animated Workflow">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#eef2ff"/>
+      <stop offset="55%" stop-color="#f1f5ff"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
     </linearGradient>
     <linearGradient id="packetGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#6366f1"/>
-      <stop offset="100%" stop-color="#10b981"/>
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="30%" stop-color="#6366f1"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
     </linearGradient>
-    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="145%">
       <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
     </filter>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <style>
-      .title { font: 800 20px 'Segoe UI', Inter, Arial, sans-serif; fill: #0f172a; }
-      .subtitle { font: 500 12px 'Segoe UI', Inter, Arial, sans-serif; fill: #64748b; }
+      .title { font: 800 22px 'Segoe UI', Inter, Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 500 12.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #475569; }
       .badge-txt { font: 700 10px 'Segoe UI', Inter, Arial, sans-serif; letter-spacing: 0.6px; fill: #047857; }
+      .section-lbl { font: 700 10px 'Segoe UI', Inter, Arial, sans-serif; letter-spacing: 0.8px; fill: #64748b; }
       .step-num { font: 800 12px 'Segoe UI', Inter, Arial, sans-serif; fill: #ffffff; }
-      .node-title { font: 700 13.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #0f172a; }
-      .node-sub { font: 500 10.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #64748b; }
-      .pill-txt { font: 700 9.5px 'Segoe UI', Inter, Arial, sans-serif; }
-      .cancel-txt { font: 700 11px 'Segoe UI', Inter, Arial, sans-serif; fill: #be123c; }
+      .role-txt { font: 700 9px 'Segoe UI', Inter, Arial, sans-serif; letter-spacing: 0.3px; }
+      .node-title { font: 700 14px 'Segoe UI', Inter, Arial, sans-serif; fill: #0f172a; }
+      .route-txt { font: 600 10px Consolas, 'Courier New', monospace; fill: #6366f1; }
+      .node-item { font: 500 10.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #475569; }
+      .pill-txt { font: 700 9.2px 'Segoe UI', Inter, Arial, sans-serif; letter-spacing: 0.2px; }
+      .cancel-txt { font: 700 11.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #be123c; }
       .cancel-sub { font: 500 10px 'Segoe UI', Inter, Arial, sans-serif; fill: #9f1239; }
-      .footer-txt { font: 600 11.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #334155; }
-      .legend-txt { font: 600 10.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #475569; }
+      .box-title { font: 700 11px 'Segoe UI', Inter, Arial, sans-serif; fill: #1e293b; }
+      .box-sub { font: 500 9.8px 'Segoe UI', Inter, Arial, sans-serif; fill: #475569; }
+      .mono-sm { font: 600 9.5px Consolas, 'Courier New', monospace; fill: #334155; }
+      .footer-txt { font: 600 12px 'Segoe UI', Inter, Arial, sans-serif; fill: #1e293b; }
+      .legend-txt { font: 600 10.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #64748b; }
 
       .dash-flow {
-        stroke-dasharray: 8 7;
+        stroke-dasharray: 7 6;
         animation: dashMove 1.4s linear infinite;
       }
       @keyframes dashMove {
-        from { stroke-dashoffset: 30; }
+        from { stroke-dashoffset: 26; }
         to { stroke-dashoffset: 0; }
       }
 
       .live-dot {
         animation: livePulse 1.8s ease-in-out infinite;
-        transform-origin: center;
       }
       @keyframes livePulse {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.35; }
       }
 
-      .node-1 { animation: highlight1 10s ease-in-out infinite; }
-      .node-2 { animation: highlight2 10s ease-in-out infinite; }
-      .node-3 { animation: highlight3 10s ease-in-out infinite; }
-      .node-4 { animation: highlight4 10s ease-in-out infinite; }
-      .node-5 { animation: highlight5 10s ease-in-out infinite; }
+      .node-1 { animation: h1 12s ease-in-out infinite; }
+      .node-2 { animation: h2 12s ease-in-out infinite; }
+      .node-3 { animation: h3 12s ease-in-out infinite; }
+      .node-4 { animation: h4 12s ease-in-out infinite; }
+      .node-5 { animation: h5 12s ease-in-out infinite; }
 
-      @keyframes highlight1 {
-        0%, 18% { stroke: #f59e0b; stroke-width: 2.8; }
-        22%, 100% { stroke: #e2e8f0; stroke-width: 1.5; }
-      }
-      @keyframes highlight2 {
-        0%, 17% { stroke: #e2e8f0; stroke-width: 1.5; }
-        20%, 38% { stroke: #6366f1; stroke-width: 2.8; }
-        42%, 100% { stroke: #e2e8f0; stroke-width: 1.5; }
-      }
-      @keyframes highlight3 {
-        0%, 37% { stroke: #e2e8f0; stroke-width: 1.5; }
-        40%, 58% { stroke: #10b981; stroke-width: 2.8; }
-        62%, 100% { stroke: #e2e8f0; stroke-width: 1.5; }
-      }
-      @keyframes highlight4 {
-        0%, 57% { stroke: #e2e8f0; stroke-width: 1.5; }
-        60%, 78% { stroke: #0ea5e9; stroke-width: 2.8; }
-        82%, 100% { stroke: #e2e8f0; stroke-width: 1.5; }
-      }
-      @keyframes highlight5 {
-        0%, 77% { stroke: #e2e8f0; stroke-width: 1.5; }
-        80%, 96% { stroke: #8b5cf6; stroke-width: 2.8; }
-        100% { stroke: #e2e8f0; stroke-width: 1.5; }
-      }
+      @keyframes h1 { 0%, 18% { stroke: #f59e0b; stroke-width: 2.8; } 22%, 100% { stroke: #e2e8f0; stroke-width: 1.5; } }
+      @keyframes h2 { 0%, 17% { stroke: #e2e8f0; stroke-width: 1.5; } 20%, 38% { stroke: #6366f1; stroke-width: 2.8; } 42%, 100% { stroke: #e2e8f0; stroke-width: 1.5; } }
+      @keyframes h3 { 0%, 37% { stroke: #e2e8f0; stroke-width: 1.5; } 40%, 58% { stroke: #10b981; stroke-width: 2.8; } 62%, 100% { stroke: #e2e8f0; stroke-width: 1.5; } }
+      @keyframes h4 { 0%, 57% { stroke: #e2e8f0; stroke-width: 1.5; } 60%, 78% { stroke: #0ea5e9; stroke-width: 2.8; } 82%, 100% { stroke: #e2e8f0; stroke-width: 1.5; } }
+      @keyframes h5 { 0%, 77% { stroke: #e2e8f0; stroke-width: 1.5; } 80%, 96% { stroke: #8b5cf6; stroke-width: 2.8; } 100% { stroke: #e2e8f0; stroke-width: 1.5; } }
 
-      .ring-1 { animation: ringPulse1 10s ease-in-out infinite; transform-origin: 112px 190px; }
-      .ring-2 { animation: ringPulse2 10s ease-in-out infinite; transform-origin: 306px 190px; }
-      .ring-3 { animation: ringPulse3 10s ease-in-out infinite; transform-origin: 500px 190px; }
-      .ring-4 { animation: ringPulse4 10s ease-in-out infinite; transform-origin: 694px 190px; }
-      .ring-5 { animation: ringPulse5 10s ease-in-out infinite; transform-origin: 888px 190px; }
+      .ring-1 { animation: r1 12s ease-in-out infinite; }
+      .ring-2 { animation: r2 12s ease-in-out infinite; }
+      .ring-3 { animation: r3 12s ease-in-out infinite; }
+      .ring-4 { animation: r4 12s ease-in-out infinite; }
+      .ring-5 { animation: r5 12s ease-in-out infinite; }
 
-      @keyframes ringPulse1 { 0%, 16% { opacity: 0.45; } 20%, 100% { opacity: 0; } }
-      @keyframes ringPulse2 { 0%, 18% { opacity: 0; } 20%, 36% { opacity: 0.45; } 40%, 100% { opacity: 0; } }
-      @keyframes ringPulse3 { 0%, 38% { opacity: 0; } 40%, 56% { opacity: 0.45; } 60%, 100% { opacity: 0; } }
-      @keyframes ringPulse4 { 0%, 58% { opacity: 0; } 60%, 76% { opacity: 0.45; } 80%, 100% { opacity: 0; } }
-      @keyframes ringPulse5 { 0%, 78% { opacity: 0; } 80%, 95% { opacity: 0.45; } 100% { opacity: 0; } }
+      @keyframes r1 { 0%, 17% { opacity: 0.4; } 21%, 100% { opacity: 0; } }
+      @keyframes r2 { 0%, 18% { opacity: 0; } 21%, 37% { opacity: 0.4; } 41%, 100% { opacity: 0; } }
+      @keyframes r3 { 0%, 38% { opacity: 0; } 41%, 57% { opacity: 0.4; } 61%, 100% { opacity: 0; } }
+      @keyframes r4 { 0%, 58% { opacity: 0; } 61%, 77% { opacity: 0.4; } 81%, 100% { opacity: 0; } }
+      @keyframes r5 { 0%, 78% { opacity: 0; } 81%, 96% { opacity: 0.4; } 100% { opacity: 0; } }
 
       .progress-bar {
-        transform-origin: 40px 399px;
-        animation: barFill 10s linear infinite;
+        transform-origin: 36px 560px;
+        animation: barFill 12s linear infinite;
       }
       @keyframes barFill {
         0% { transform: scaleX(0.02); }
@@ -106,11 +95,11 @@
         100% { transform: scaleX(1); }
       }
 
-      .cap-1 { animation: show1 10s infinite; }
-      .cap-2 { animation: show2 10s infinite; }
-      .cap-3 { animation: show3 10s infinite; }
-      .cap-4 { animation: show4 10s infinite; }
-      .cap-5 { animation: show5 10s infinite; }
+      .cap-1 { animation: show1 12s infinite; }
+      .cap-2 { animation: show2 12s infinite; }
+      .cap-3 { animation: show3 12s infinite; }
+      .cap-4 { animation: show4 12s infinite; }
+      .cap-5 { animation: show5 12s infinite; }
 
       @keyframes show1 { 0%, 19% { opacity: 1; } 20%, 100% { opacity: 0; } }
       @keyframes show2 { 0%, 19% { opacity: 0; } 20%, 39% { opacity: 1; } 40%, 100% { opacity: 0; } }
@@ -118,134 +107,202 @@
       @keyframes show4 { 0%, 59% { opacity: 0; } 60%, 79% { opacity: 1; } 80%, 100% { opacity: 0; } }
       @keyframes show5 { 0%, 79% { opacity: 0; } 80%, 100% { opacity: 1; } }
 
-      .cancel-pulse {
-        animation: cancelFade 10s ease-in-out infinite;
-      }
-      @keyframes cancelFade {
-        0%, 20% { opacity: 0.65; }
-        26%, 36% { opacity: 1; }
-        42%, 100% { opacity: 0.65; }
-      }
+      .cancel-pulse { animation: cancelFade 12s ease-in-out infinite; }
+      @keyframes cancelFade { 0%, 19% { opacity: 0.72; } 25%, 37% { opacity: 1; } 42%, 100% { opacity: 0.72; } }
     </style>
   </defs>
 
-  <!-- Background Frame -->
-  <rect x="8" y="8" width="984" height="424" rx="22" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Outer Frame -->
+  <rect x="8" y="8" width="1064" height="584" rx="22" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-width="1.5"/>
 
   <!-- Header -->
-  <text x="36" y="48" class="title">Labour Payment System — Workflow</text>
-  <text x="36" y="68" class="subtitle">Entry se Payment &amp; Reporting tak poora process • Zero external backend</text>
+  <text x="36" y="48" class="title">Labour Payment System — Detailed Workflow</text>
+  <text x="36" y="70" class="subtitle">Entry creation se Verification, Payment Disbursal, Reporting, Tally Model &amp; Local Persistence tak end-to-end flow</text>
 
-  <!-- Live Local Badge -->
-  <rect x="780" y="30" width="184" height="30" rx="15" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.2"/>
-  <circle cx="798" cy="45" r="4.5" fill="#059669" class="live-dot"/>
-  <text x="810" y="49" class="badge-txt">FRESH LOCAL DEMO MODE</text>
+  <!-- Status Badge -->
+  <rect x="844" y="30" width="200" height="32" rx="16" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.3"/>
+  <circle cx="863" cy="46" r="4.5" fill="#059669" class="live-dot"/>
+  <text x="876" y="50" class="badge-txt">FRESH LOCAL DEMO • NO LOGIN</text>
 
-  <!-- Connecting Animated Dashed Lines -->
-  <line x1="186" y1="190" x2="232" y2="190" stroke="#94a3b8" stroke-width="2.2" class="dash-flow"/>
-  <polygon points="227,184 236,190 227,196" fill="#6366f1"/>
+  <text x="36" y="102" class="section-lbl">CORE PROCESSING PIPELINE (AUTO-ANIMATED)</text>
 
-  <line x1="380" y1="190" x2="426" y2="190" stroke="#94a3b8" stroke-width="2.2" class="dash-flow"/>
-  <polygon points="421,184 430,190 421,196" fill="#10b981"/>
+  <!-- Connector Arrows -->
+  <line x1="210" y1="226" x2="238" y2="226" stroke="#94a3b8" stroke-width="2.2" class="dash-flow"/>
+  <polygon points="233,220 242,226 233,232" fill="#6366f1"/>
 
-  <line x1="574" y1="190" x2="620" y2="190" stroke="#94a3b8" stroke-width="2.2" class="dash-flow"/>
-  <polygon points="615,184 624,190 615,196" fill="#0ea5e9"/>
+  <line x1="418" y1="226" x2="446" y2="226" stroke="#94a3b8" stroke-width="2.2" class="dash-flow"/>
+  <polygon points="441,220 450,226 441,232" fill="#10b981"/>
 
-  <line x1="768" y1="190" x2="814" y2="190" stroke="#94a3b8" stroke-width="2.2" class="dash-flow"/>
-  <polygon points="809,184 818,190 809,196" fill="#8b5cf6"/>
+  <line x1="626" y1="226" x2="654" y2="226" stroke="#94a3b8" stroke-width="2.2" class="dash-flow"/>
+  <polygon points="649,220 658,226 649,232" fill="#0ea5e9"/>
 
-  <!-- Travelling Glowing Data Packet along Main Pipeline -->
+  <line x1="834" y1="226" x2="862" y2="226" stroke="#94a3b8" stroke-width="2.2" class="dash-flow"/>
+  <polygon points="857,220 866,226 857,232" fill="#8b5cf6"/>
+
+  <!-- Travelling Glowing Data Packet -->
   <circle r="6" fill="url(#packetGrad)" filter="url(#glow)">
-    <animateMotion dur="10s" repeatCount="indefinite"
-      path="M 112 190 L 306 190 L 500 190 L 694 190 L 888 190"/>
+    <animateMotion dur="12s" repeatCount="indefinite"
+      path="M 122 226 L 330 226 L 538 226 L 746 226 L 954 226"/>
   </circle>
 
-  <!-- Highlight Glow Halos -->
-  <rect x="34" y="112" width="156" height="156" rx="20" fill="none" stroke="#f59e0b" stroke-width="5" class="ring-1"/>
-  <rect x="228" y="112" width="156" height="156" rx="20" fill="none" stroke="#6366f1" stroke-width="5" class="ring-2"/>
-  <rect x="422" y="112" width="156" height="156" rx="20" fill="none" stroke="#10b981" stroke-width="5" class="ring-3"/>
-  <rect x="616" y="112" width="156" height="156" rx="20" fill="none" stroke="#0ea5e9" stroke-width="5" class="ring-4"/>
-  <rect x="810" y="112" width="156" height="156" rx="20" fill="none" stroke="#8b5cf6" stroke-width="5" class="ring-5"/>
+  <!-- Active Highlight Halos -->
+  <rect x="30" y="114" width="184" height="224" rx="20" fill="none" stroke="#f59e0b" stroke-width="5" class="ring-1"/>
+  <rect x="238" y="114" width="184" height="224" rx="20" fill="none" stroke="#6366f1" stroke-width="5" class="ring-2"/>
+  <rect x="446" y="114" width="184" height="224" rx="20" fill="none" stroke="#10b981" stroke-width="5" class="ring-3"/>
+  <rect x="654" y="114" width="184" height="224" rx="20" fill="none" stroke="#0ea5e9" stroke-width="5" class="ring-4"/>
+  <rect x="862" y="114" width="184" height="224" rx="20" fill="none" stroke="#8b5cf6" stroke-width="5" class="ring-5"/>
 
-  <!-- NODE 1: New Entry -->
+  <!-- CARD 1: New Work Entry -->
   <g filter="url(#cardShadow)">
-    <rect x="38" y="116" width="148" height="148" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-1"/>
+    <rect x="34" y="118" width="176" height="216" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-1"/>
   </g>
-  <circle cx="112" cy="148" r="16" fill="#f59e0b"/>
-  <text x="112" y="152" text-anchor="middle" class="step-num">1</text>
-  <text x="112" y="185" text-anchor="middle" class="node-title">New Work Entry</text>
-  <text x="112" y="203" text-anchor="middle" class="node-sub">Auto ID: WRK-XXXX</text>
-  <text x="112" y="218" text-anchor="middle" class="node-sub">Count × Rate = Total</text>
-  <rect x="52" y="232" width="120" height="20" rx="10" fill="#fef3c7"/>
-  <text x="112" y="245" text-anchor="middle" class="pill-txt" fill="#b45309">PENDING VERIFICATION</text>
+  <circle cx="58" cy="142" r="13" fill="#f59e0b"/>
+  <text x="58" y="146" text-anchor="middle" class="step-num">1</text>
+  <rect x="78" y="131" width="118" height="20" rx="10" fill="#fffbeb"/>
+  <text x="137" y="144" text-anchor="middle" class="role-txt" fill="#b45309">SUPERVISOR / ADMIN</text>
+  <text x="48" y="176" class="node-title">New Work Entry</text>
+  <text x="48" y="191" class="route-txt">NewEntryModal.jsx</text>
+  <line x1="48" y1="201" x2="196" y2="201" stroke="#f1f5f9" stroke-width="1.5"/>
+  <text x="48" y="218" class="node-item">• Auto ID: WRK-0001...</text>
+  <text x="48" y="234" class="node-item">• Date, Shift, Firm, Work</text>
+  <text x="48" y="250" class="node-item">• Qty (Tons/Units) &amp; Names</text>
+  <text x="48" y="266" class="node-item">• Count × Rate = Total ₹</text>
+  <text x="48" y="282" class="node-item">• Optional Work Remark</text>
+  <rect x="48" y="297" width="148" height="22" rx="11" fill="#fef3c7"/>
+  <text x="122" y="311" text-anchor="middle" class="pill-txt" fill="#b45309">PENDING VERIFICATION</text>
 
-  <!-- NODE 2: Verification -->
+  <!-- CARD 2: Verification -->
   <g filter="url(#cardShadow)">
-    <rect x="232" y="116" width="148" height="148" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-2"/>
+    <rect x="242" y="118" width="176" height="216" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-2"/>
   </g>
-  <circle cx="306" cy="148" r="16" fill="#6366f1"/>
-  <text x="306" y="152" text-anchor="middle" class="step-num">2</text>
-  <text x="306" y="185" text-anchor="middle" class="node-title">Verification</text>
-  <text x="306" y="203" text-anchor="middle" class="node-sub">Supervisor / Ops check</text>
-  <text x="306" y="218" text-anchor="middle" class="node-sub">Verify or Cancel + Remark</text>
-  <rect x="256" y="232" width="100" height="20" rx="10" fill="#e0e7ff"/>
-  <text x="306" y="245" text-anchor="middle" class="pill-txt" fill="#4338ca">VERIFIED</text>
+  <circle cx="266" cy="142" r="13" fill="#6366f1"/>
+  <text x="266" y="146" text-anchor="middle" class="step-num">2</text>
+  <rect x="286" y="131" width="118" height="20" rx="10" fill="#eef2ff"/>
+  <text x="345" y="144" text-anchor="middle" class="role-txt" fill="#4338ca">VERIFIER / OPS</text>
+  <text x="256" y="176" class="node-title">Verification</text>
+  <text x="256" y="191" class="route-txt">/verification</text>
+  <line x1="256" y1="201" x2="404" y2="201" stroke="#f1f5f9" stroke-width="1.5"/>
+  <text x="256" y="218" class="node-item">• Pending queue review</text>
+  <text x="256" y="234" class="node-item">• Cross-check qty &amp; workers</text>
+  <text x="256" y="250" class="node-item">• Add verification remarks</text>
+  <text x="256" y="266" class="node-item">• Action: Verify or Cancel</text>
+  <text x="256" y="282" class="node-item">• Sets actual timestamp</text>
+  <rect x="256" y="297" width="148" height="22" rx="11" fill="#e0e7ff"/>
+  <text x="330" y="311" text-anchor="middle" class="pill-txt" fill="#4338ca">VERIFIED (PENDING APPR.)</text>
 
-  <!-- NODE 3: Payment Disbursal -->
+  <!-- CARD 3: Payment Report -->
   <g filter="url(#cardShadow)">
-    <rect x="426" y="116" width="148" height="148" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-3"/>
+    <rect x="450" y="118" width="176" height="216" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-3"/>
   </g>
-  <circle cx="500" cy="148" r="16" fill="#10b981"/>
-  <text x="500" y="152" text-anchor="middle" class="step-num">3</text>
-  <text x="500" y="185" text-anchor="middle" class="node-title">Payment Report</text>
-  <text x="500" y="203" text-anchor="middle" class="node-sub">Single / Bulk Mark Paid</text>
-  <text x="500" y="218" text-anchor="middle" class="node-sub">CSV Export &amp; Print</text>
-  <rect x="450" y="232" width="100" height="20" rx="10" fill="#d1fae5"/>
-  <text x="500" y="245" text-anchor="middle" class="pill-txt" fill="#047857">PAID</text>
+  <circle cx="474" cy="142" r="13" fill="#10b981"/>
+  <text x="474" y="146" text-anchor="middle" class="step-num">3</text>
+  <rect x="494" y="131" width="118" height="20" rx="10" fill="#ecfdf5"/>
+  <text x="553" y="144" text-anchor="middle" class="role-txt" fill="#047857">PAYMENT OFFICER</text>
+  <text x="464" y="176" class="node-title">Payment Report</text>
+  <text x="464" y="191" class="route-txt">/payment-report</text>
+  <line x1="464" y1="201" x2="612" y2="201" stroke="#f1f5f9" stroke-width="1.5"/>
+  <text x="464" y="218" class="node-item">• Lists verified queue</text>
+  <text x="464" y="234" class="node-item">• Single or Bulk Mark Paid</text>
+  <text x="464" y="250" class="node-item">• Method: Direct Payment</text>
+  <text x="464" y="266" class="node-item">• Week &amp; date range filter</text>
+  <text x="464" y="282" class="node-item">• Completed history tab</text>
+  <rect x="464" y="297" width="148" height="22" rx="11" fill="#d1fae5"/>
+  <text x="538" y="311" text-anchor="middle" class="pill-txt" fill="#047857">PAID (PENDING TALLY)</text>
 
-  <!-- NODE 4: Reports / Optional Approval & Tally -->
+  <!-- CARD 4: Reports & Tally Model -->
   <g filter="url(#cardShadow)">
-    <rect x="620" y="116" width="148" height="148" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-4"/>
+    <rect x="658" y="118" width="176" height="216" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-4"/>
   </g>
-  <circle cx="694" cy="148" r="16" fill="#0ea5e9"/>
-  <text x="694" y="152" text-anchor="middle" class="step-num">4</text>
-  <text x="694" y="185" text-anchor="middle" class="node-title">Reports &amp; Tally</text>
-  <text x="694" y="203" text-anchor="middle" class="node-sub">Weekly / Work / Labour</text>
-  <text x="694" y="218" text-anchor="middle" class="node-sub">Tally fields ready in model</text>
-  <rect x="638" y="232" width="112" height="20" rx="10" fill="#e0f2fe"/>
-  <text x="694" y="245" text-anchor="middle" class="pill-txt" fill="#0369a1">TRACKED / EXPORTED</text>
+  <circle cx="682" cy="142" r="13" fill="#0ea5e9"/>
+  <text x="682" y="146" text-anchor="middle" class="step-num">4</text>
+  <rect x="702" y="131" width="118" height="20" rx="10" fill="#f0f9ff"/>
+  <text x="761" y="144" text-anchor="middle" class="role-txt" fill="#0369a1">ACCOUNTS / EXPORT</text>
+  <text x="672" y="176" class="node-title">Reports &amp; Tally</text>
+  <text x="672" y="191" class="route-txt">exportUtils • Stepper</text>
+  <line x1="672" y1="201" x2="820" y2="201" stroke="#f1f5f9" stroke-width="1.5"/>
+  <text x="672" y="218" class="node-item">• Work-Type wise report</text>
+  <text x="672" y="234" class="node-item">• Labour &amp; Date wise tabs</text>
+  <text x="672" y="250" class="node-item">• CSV export &amp; Print view</text>
+  <text x="672" y="266" class="node-item">• Approval &amp; Tally hooks</text>
+  <text x="672" y="282" class="node-item">• Delay calc (Planned/Act.)</text>
+  <rect x="672" y="297" width="148" height="22" rx="11" fill="#e0f2fe"/>
+  <text x="746" y="311" text-anchor="middle" class="pill-txt" fill="#0369a1">REPORTED / TALLY READY</text>
 
-  <!-- NODE 5: Local Storage -->
+  <!-- CARD 5: Local Storage -->
   <g filter="url(#cardShadow)">
-    <rect x="814" y="116" width="148" height="148" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-5"/>
+    <rect x="866" y="118" width="176" height="216" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" class="node-5"/>
   </g>
-  <circle cx="888" cy="148" r="16" fill="#8b5cf6"/>
-  <text x="888" y="152" text-anchor="middle" class="step-num">5</text>
-  <text x="888" y="185" text-anchor="middle" class="node-title">Local Storage</text>
-  <text x="888" y="203" text-anchor="middle" class="node-sub">Saved inside browser</text>
-  <text x="888" y="218" text-anchor="middle" class="node-sub">Zero external API calls</text>
-  <rect x="836" y="232" width="104" height="20" rx="10" fill="#ede9fe"/>
-  <text x="888" y="245" text-anchor="middle" class="pill-txt" fill="#6d28d9">INSTANT SYNC</text>
+  <circle cx="890" cy="142" r="13" fill="#8b5cf6"/>
+  <text x="890" y="146" text-anchor="middle" class="step-num">5</text>
+  <rect x="910" y="131" width="118" height="20" rx="10" fill="#f5f3ff"/>
+  <text x="969" y="144" text-anchor="middle" class="role-txt" fill="#6d28d9">LOCAL DEMO LAYER</text>
+  <text x="880" y="176" class="node-title">Local Storage</text>
+  <text x="880" y="191" class="route-txt">api.js • AppContext</text>
+  <line x1="880" y1="201" x2="1028" y2="201" stroke="#f1f5f9" stroke-width="1.5"/>
+  <text x="880" y="218" class="node-item">• Instant 0ms UI updates</text>
+  <text x="880" y="234" class="node-item">• labour_sys_entries</text>
+  <text x="880" y="250" class="node-item">• labour_sys_master</text>
+  <text x="880" y="266" class="node-item">• labour_sys_users_db</text>
+  <text x="880" y="282" class="node-item">• Zero Sheets / Supabase</text>
+  <rect x="880" y="297" width="148" height="22" rx="11" fill="#ede9fe"/>
+  <text x="954" y="311" text-anchor="middle" class="pill-txt" fill="#6d28d9">SAVED IN BROWSER</text>
 
-  <!-- Cancel Branch from Verification -->
+  <!-- Bottom Branch & Supporting Details Row -->
+  <text x="36" y="368" class="section-lbl">EXCEPTION BRANCH, DELAY TRACKING &amp; SUPPORTING MODULES</text>
+
+  <!-- Vertical branch from Verification to Cancelled -->
   <g class="cancel-pulse">
-    <line x1="306" y1="264" x2="306" y2="296" stroke="#e11d48" stroke-width="2" stroke-dasharray="5 4"/>
-    <polygon points="301,291 306,299 311,291" fill="#e11d48"/>
-    <rect x="208" y="300" width="196" height="44" rx="12" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.3"/>
-    <text x="306" y="319" text-anchor="middle" class="cancel-txt">✕  Cancelled Entry</text>
-    <text x="306" y="335" text-anchor="middle" class="cancel-sub">Payment queue se excluded + remarks</text>
+    <line x1="330" y1="334" x2="330" y2="378" stroke="#e11d48" stroke-width="2" stroke-dasharray="5 4"/>
+    <polygon points="325,373 330,382 335,373" fill="#e11d48"/>
+    <rect x="34" y="384" width="384" height="62" rx="12" fill="#fff1f2" stroke="#fda4af" stroke-width="1.4"/>
+    <text x="52" y="407" class="cancel-txt">✕  Cancelled Branch (from Verification)</text>
+    <text x="52" y="424" class="cancel-sub">Status: Cancelled • cancellationRemarks + cancelledActual timestamp stored</text>
+    <text x="52" y="438" class="cancel-sub">Excluded from Payment Queue, Paid Totals &amp; Pending Amount KPIs</text>
   </g>
 
-  <!-- Footer Animated Progress Bar & Step Caption -->
-  <rect x="38" y="366" width="924" height="44" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-  <rect x="40" y="399" width="920" height="7" rx="3.5" fill="#f1f5f9"/>
-  <rect x="40" y="399" width="920" height="7" rx="3.5" fill="url(#packetGrad)" class="progress-bar"/>
+  <!-- 4-Stage Delay Model Box -->
+  <rect x="438" y="384" width="332" height="62" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="454" y="405" class="box-title">⏱  Delay Tracking Model (WorkflowStepper)</text>
+  <text x="454" y="422" class="box-sub">Har stage me 3 timestamps: Planned → Actual → Delay</text>
+  <text x="454" y="437" class="mono-sm">verification | approval | payment | tally</text>
 
-  <text x="54" y="388" class="footer-txt cap-1">Step 1/5 • New Entry Form se work create hota hai (status: Pending Verification)</text>
-  <text x="54" y="388" class="footer-txt cap-2">Step 2/5 • Verification page par supervisor Verify ya Cancel karta hai</text>
-  <text x="54" y="388" class="footer-txt cap-3">Step 3/5 • Verified work Payment Report queue me aata hai — single ya bulk Mark Paid</text>
-  <text x="54" y="388" class="footer-txt cap-4">Step 4/5 • Dashboard, Work Tracker &amp; CSV/Print Reports update hote hain</text>
-  <text x="54" y="388" class="footer-txt cap-5">Step 5/5 • Saara data browser ke localStorage me instantly persist rehta hai</text>
+  <!-- Zero Backend Notice Box -->
+  <rect x="788" y="384" width="254" height="62" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
+  <text x="804" y="405" class="box-title">🔒  100% Offline Demo Mode</text>
+  <text x="804" y="422" class="box-sub">No Login • No Google Sheets • No Git Link</text>
+  <text x="804" y="437" class="mono-sm">flag: labour_sys_fresh_demo_v1</text>
 
-  <text x="946" y="388" text-anchor="end" class="legend-txt">10s Auto Loop</text>
+  <!-- Supporting App Modules Strip -->
+  <rect x="34" y="460" width="242" height="44" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="48" y="479" class="box-title">📊 Dashboard</text>
+  <text x="148" y="479" class="route-txt">/</text>
+  <text x="48" y="494" class="box-sub">KPIs, week filter &amp; summary cards</text>
+
+  <rect x="288" y="460" width="242" height="44" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="302" y="479" class="box-title">📋 All Work IDs</text>
+  <text x="410" y="479" class="route-txt">/tracker</text>
+  <text x="302" y="494" class="box-sub">Search, filters, timeline &amp; admin edit</text>
+
+  <rect x="542" y="460" width="242" height="44" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="556" y="479" class="box-title">🏭 Production</text>
+  <text x="650" y="479" class="route-txt">/production</text>
+  <text x="556" y="494" class="box-sub">Grinding &amp; Crushing demo views</text>
+
+  <rect x="796" y="460" width="246" height="44" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="810" y="479" class="box-title">🛡️ Administration</text>
+  <text x="928" y="479" class="route-txt">/admin</text>
+  <text x="810" y="494" class="box-sub">Users, roles, module &amp; firm access</text>
+
+  <!-- Animated Footer Progress Bar -->
+  <rect x="34" y="520" width="1008" height="52" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="36" y="560" width="1004" height="7" rx="3.5" fill="#f1f5f9"/>
+  <rect x="36" y="560" width="1004" height="7" rx="3.5" fill="url(#packetGrad)" class="progress-bar"/>
+
+  <text x="52" y="544" class="footer-txt cap-1">Step 1/5 • Supervisor NewEntryModal se work entry banata hai (Auto WRK-XXXX, Count × Rate = Total)</text>
+  <text x="52" y="544" class="footer-txt cap-2">Step 2/5 • Verifier /verification par review karke Verify karta hai ya remark ke saath Cancel</text>
+  <text x="52" y="544" class="footer-txt cap-3">Step 3/5 • Payment Officer /payment-report se single ya bulk Mark Paid (Direct Payment) karta hai</text>
+  <text x="52" y="544" class="footer-txt cap-4">Step 4/5 • Weekly / Work-Type / Labour-Wise reports, CSV export, Print &amp; Tally model ready rehte hain</text>
+  <text x="52" y="544" class="footer-txt cap-5">Step 5/5 • Saara state instantly update hokar browser ke localStorage me offline persist hota hai</text>
+
+  <text x="1024" y="544" text-anchor="end" class="legend-txt">12s Auto Loop</text>
 </svg>
